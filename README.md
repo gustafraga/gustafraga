@@ -66,8 +66,6 @@
 | 🎮 [Cubethastic](https://github.com/gustafraga/cubethastic_unity) | Jogo em Unity com movimentação, colisão, pontuação, menu e conclusão de fase | Unity · C# |
 | ☕ [POO em Java](https://github.com/gustafraga/programacao_orientada_objeto) | Modelagem de domínios com herança e classes abstratas | Java |
 
-🌱 **Em construção:** um resumidor de chamados com LLM e o **DeskGuard Assistente**, que sugere procedimentos de Service Desk com base em documentos (RAG), citando a fonte.
-
 ---
 
 <div align="center">
