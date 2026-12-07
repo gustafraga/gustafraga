@@ -14,26 +14,11 @@
 
 ### `> whoami`
 
-🎓 Ciência da Computação, 6º semestre na FACAPE (formatura em 2028).
+🎓 Ciência da Computação, 7º semestre na FACAPE.
 
-🛠️ Estagiário de TI no Grupo Parvi: chamados, Active Directory, redes, impressoras e Windows.
+🛠️ Estagiário de TI no Grupo Parvi: Analista de Suporte N1 Help Desk / Service Desk.
 
 🤖 Uso IA para automatizar trabalho repetitivo. Eu rodava os mesmos diagnósticos à mão em todo chamado, então construí o **[DeskGuard](https://github.com/gustafraga/DeskGuard)** com ajuda do DeepSeek e do Google AI Studio. Ele roda os diagnósticos e gera o relatório do chamado.
-
-🗣️ Quero trabalhar implantando IA em empresas e apresentar o que construo em eventos.
-
----
-
-### `⌁ ESTUDANDO AGORA`
-
-Plano de 9 meses, começado em novembro de 2026:
-
-| Fase | Tema | Status |
-|---|---|---|
-| 1 | LLMs, prompt engineering, Python e APIs | 🔄 em andamento |
-| 2 | Automação (n8n), agentes e RAG | ⏳ próxima |
-| 3 | Cloud, deploy e segurança de IA | ⏳ |
-| 4 | Soluções com IA para um negócio real | ⏳ |
 
 ---
 
@@ -53,7 +38,7 @@ Plano de 9 meses, começado em novembro de 2026:
 
 <br>
 
-**IA (uso diário & estudo)**
+**IA**
 <br>
 <img src="https://img.shields.io/badge/DeepSeek-0D0D0D?style=for-the-badge&logo=deepseek&logoColor=EA1D2C"/>
 <img src="https://img.shields.io/badge/Gemini%20%2F%20AI%20Studio-0D0D0D?style=for-the-badge&logo=googlegemini&logoColor=EA1D2C"/>
