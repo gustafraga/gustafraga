@@ -18,9 +18,9 @@
 
 🛠️ Estagiário de TI no Grupo Parvi: Analista de Suporte N1 Help Desk / Service Desk.
 
-🤖 Uso IA para automatizar trabalho repetitivo. Eu rodava os mesmos diagnósticos à mão em todo chamado, então construí o **[DeskGuard](https://github.com/gustafraga/DeskGuard)** com ajuda do DeepSeek e do Google AI Studio. Ele roda os diagnósticos e gera o relatório do chamado.
+🤖 Uso IA para eliminar tarefas repetitivas e criar soluções inovadoras para o dia a dia das pessoas.
 
----
+--- 
 
 ### `♦ STACK`
 
